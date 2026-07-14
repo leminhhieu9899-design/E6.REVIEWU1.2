@@ -1,0 +1,1164 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bài kiểm tra Unit 1 & 2 - Tiếng Anh 6</title>
+    <style>
+      :root {
+        --ink: #172033;
+        --muted: #667085;
+        --paper: #fffdf8;
+        --line: #e6eaf2;
+        --teal: #0f9f9a;
+        --blue: #2563eb;
+        --sun: #f7b731;
+        --rose: #ef476f;
+        --green: #21a67a;
+        --violet: #7c3aed;
+        --soft-blue: #eaf3ff;
+        --soft-teal: #e6fbf8;
+        --soft-sun: #fff4cf;
+        --soft-rose: #ffe9ef;
+        --shadow: 0 18px 50px rgba(29, 43, 76, 0.14);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(circle at 12% 8%, rgba(247, 183, 49, 0.26), transparent 28rem),
+          radial-gradient(circle at 92% 4%, rgba(15, 159, 154, 0.18), transparent 24rem),
+          linear-gradient(135deg, #f7fbff 0%, #fffaf0 48%, #f4fbf8 100%);
+        color: var(--ink);
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+      }
+
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+      }
+
+      .page-shell {
+        min-height: 100vh;
+      }
+
+      .hero {
+        position: relative;
+        overflow: hidden;
+        padding: 28px 18px 34px;
+        color: #ffffff;
+        background:
+          linear-gradient(120deg, rgba(18, 101, 216, 0.92), rgba(15, 159, 154, 0.92)),
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='520' viewBox='0 0 1200 520'%3E%3Crect width='1200' height='520' fill='%232563eb'/%3E%3Cg opacity='.24'%3E%3Cpath fill='%23ffffff' d='M90 158h132v18H90zM90 196h206v18H90zM90 234h168v18H90z'/%3E%3Cpath fill='%23f7b731' d='M724 88h270a28 28 0 0 1 28 28v204a28 28 0 0 1-28 28H724a28 28 0 0 1-28-28V116a28 28 0 0 1 28-28z'/%3E%3Cpath fill='%23ffffff' d='M738 132h240v18H738zM738 176h190v18H738zM738 220h230v18H738zM738 264h146v18H738z'/%3E%3Ccircle cx='430' cy='132' r='54' fill='%23ffffff'/%3E%3Cpath fill='%23ef476f' d='M388 292c78-66 151-66 219 0l-24 34c-52-43-108-43-170 0z'/%3E%3C/g%3E%3C/svg%3E");
+        background-size: cover;
+        background-position: center;
+      }
+
+      .hero-inner {
+        width: min(1180px, 100%);
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: minmax(0, 1.25fr) minmax(280px, 0.75fr);
+        gap: 24px;
+        align-items: center;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        gap: 8px;
+        align-items: center;
+        margin: 0 0 12px;
+        padding: 8px 12px;
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.14);
+        font-size: 0.92rem;
+        font-weight: 700;
+        letter-spacing: 0;
+      }
+
+      h1 {
+        margin: 0;
+        max-width: 820px;
+        font-size: clamp(2rem, 5vw, 4.2rem);
+        line-height: 1.02;
+        letter-spacing: 0;
+      }
+
+      .hero p {
+        max-width: 720px;
+        margin: 16px 0 0;
+        color: rgba(255, 255, 255, 0.9);
+        font-size: clamp(1rem, 2vw, 1.18rem);
+        line-height: 1.65;
+      }
+
+      .hero-stats {
+        display: grid;
+        gap: 12px;
+      }
+
+      .stat-tile {
+        display: grid;
+        grid-template-columns: 44px 1fr;
+        gap: 12px;
+        align-items: center;
+        padding: 14px;
+        border: 1px solid rgba(255, 255, 255, 0.34);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.16);
+        box-shadow: 0 18px 36px rgba(0, 0, 0, 0.1);
+        backdrop-filter: blur(10px);
+      }
+
+      .stat-icon {
+        display: grid;
+        width: 44px;
+        height: 44px;
+        place-items: center;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.22);
+        font-size: 1.25rem;
+      }
+
+      .stat-tile strong {
+        display: block;
+        font-size: 1.05rem;
+      }
+
+      .stat-tile span {
+        color: rgba(255, 255, 255, 0.84);
+        font-size: 0.9rem;
+      }
+
+      .sticky-bar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        border-bottom: 1px solid var(--line);
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(18px);
+      }
+
+      .sticky-inner {
+        width: min(1180px, calc(100% - 32px));
+        min-height: 72px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 16px;
+        align-items: center;
+      }
+
+      .status-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+      }
+
+      .pill {
+        display: inline-flex;
+        min-height: 38px;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 12px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: #ffffff;
+        color: var(--ink);
+        font-weight: 800;
+        white-space: nowrap;
+      }
+
+      .pill.warning {
+        border-color: #ffd9a3;
+        background: #fff7e6;
+        color: #895000;
+      }
+
+      .pill.danger {
+        border-color: #ffd1dc;
+        background: #fff0f4;
+        color: #ab1f45;
+      }
+
+      .primary-action,
+      .secondary-action {
+        min-height: 44px;
+        border: 0;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: 900;
+        transition:
+          transform 0.18s ease,
+          box-shadow 0.18s ease,
+          opacity 0.18s ease;
+      }
+
+      .primary-action {
+        padding: 12px 18px;
+        background: linear-gradient(135deg, var(--rose), var(--violet));
+        color: #ffffff;
+        box-shadow: 0 14px 30px rgba(124, 58, 237, 0.25);
+      }
+
+      .secondary-action {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 11px 14px;
+        border: 1px solid var(--line);
+        background: #ffffff;
+        color: var(--ink);
+        text-decoration: none;
+      }
+
+      .primary-action:hover,
+      .secondary-action:hover {
+        transform: translateY(-1px);
+      }
+
+      .primary-action:disabled {
+        cursor: not-allowed;
+        opacity: 0.62;
+        transform: none;
+      }
+
+      main {
+        width: min(1180px, calc(100% - 32px));
+        margin: 26px auto 60px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 320px;
+        gap: 22px;
+        align-items: start;
+      }
+
+      .form-panel,
+      .result-panel,
+      .exercise,
+      .side-panel {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.94);
+        box-shadow: var(--shadow);
+      }
+
+      .form-panel,
+      .result-panel {
+        padding: 18px;
+        margin-bottom: 18px;
+      }
+
+      .section-title {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        margin: 0 0 14px;
+      }
+
+      .badge {
+        display: grid;
+        width: 38px;
+        height: 38px;
+        flex: 0 0 auto;
+        place-items: center;
+        border-radius: 8px;
+        background: var(--soft-blue);
+        color: var(--blue);
+        font-weight: 900;
+      }
+
+      h2,
+      h3 {
+        margin: 0;
+        letter-spacing: 0;
+      }
+
+      h2 {
+        font-size: 1.35rem;
+      }
+
+      h3 {
+        font-size: 1.05rem;
+      }
+
+      .student-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      label.field-label {
+        display: grid;
+        gap: 7px;
+        color: var(--muted);
+        font-size: 0.9rem;
+        font-weight: 800;
+      }
+
+      input[type="text"],
+      input[type="email"] {
+        width: 100%;
+        min-height: 44px;
+        border: 1px solid #d7deea;
+        border-radius: 8px;
+        padding: 10px 12px;
+        background: #ffffff;
+        color: var(--ink);
+        outline: none;
+        transition:
+          border-color 0.18s ease,
+          box-shadow 0.18s ease;
+      }
+
+      input[type="text"]:focus {
+        border-color: var(--blue);
+        box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.13);
+      }
+
+      input[readonly] {
+        background: #f5f7fb;
+        color: #475467;
+      }
+
+      .exercise {
+        overflow: hidden;
+        margin-bottom: 18px;
+      }
+
+      .exercise-header {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 16px;
+        align-items: center;
+        padding: 18px;
+        background: linear-gradient(135deg, #ffffff, #f7fbff);
+        border-bottom: 1px solid var(--line);
+      }
+
+      .exercise-header p {
+        margin: 6px 0 0;
+        color: var(--muted);
+        line-height: 1.5;
+      }
+
+      .score-chip {
+        padding: 8px 10px;
+        border-radius: 999px;
+        background: var(--soft-teal);
+        color: #08736f;
+        font-weight: 900;
+        white-space: nowrap;
+      }
+
+      .questions {
+        display: grid;
+        gap: 14px;
+        padding: 18px;
+      }
+
+      .question {
+        display: grid;
+        gap: 10px;
+        padding: 14px;
+        border: 1px solid #edf0f6;
+        border-radius: 8px;
+        background: var(--paper);
+      }
+
+      .question.correct {
+        border-color: rgba(33, 166, 122, 0.42);
+        background: #f0fff9;
+      }
+
+      .question.wrong {
+        border-color: rgba(239, 71, 111, 0.38);
+        background: #fff5f7;
+      }
+
+      .question-title {
+        display: flex;
+        gap: 8px;
+        align-items: flex-start;
+        color: #1f2937;
+        font-weight: 900;
+        line-height: 1.45;
+      }
+
+      .number {
+        display: inline-grid;
+        width: 28px;
+        height: 28px;
+        flex: 0 0 auto;
+        place-items: center;
+        border-radius: 50%;
+        background: #e9f0ff;
+        color: var(--blue);
+        font-size: 0.86rem;
+      }
+
+      .options {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+      }
+
+      .option {
+        display: grid;
+        grid-template-columns: 22px 1fr;
+        gap: 9px;
+        align-items: start;
+        min-height: 42px;
+        padding: 10px;
+        border: 1px solid #dbe2ef;
+        border-radius: 8px;
+        background: #ffffff;
+        cursor: pointer;
+      }
+
+      .option:hover {
+        border-color: #a9bcec;
+      }
+
+      .option input {
+        width: 18px;
+        height: 18px;
+        margin: 1px 0 0;
+        accent-color: var(--blue);
+      }
+
+      .text-answer {
+        width: 100%;
+      }
+
+      .passage {
+        margin: 0 18px 6px;
+        padding: 16px;
+        border-left: 5px solid var(--sun);
+        border-radius: 8px;
+        background: #fffaf0;
+        color: #344054;
+        line-height: 1.68;
+      }
+
+      .feedback {
+        display: none;
+        padding-top: 4px;
+        color: #b42318;
+        font-size: 0.92rem;
+        font-weight: 800;
+      }
+
+      .question.wrong .feedback,
+      .question.correct .feedback {
+        display: block;
+      }
+
+      .question.correct .feedback {
+        color: #087443;
+      }
+
+      .side-panel {
+        position: sticky;
+        top: 94px;
+        padding: 16px;
+      }
+
+      .side-list {
+        display: grid;
+        gap: 10px;
+        margin: 14px 0 0;
+      }
+
+      .side-item {
+        display: grid;
+        grid-template-columns: 38px 1fr;
+        gap: 10px;
+        align-items: center;
+        padding: 10px;
+        border-radius: 8px;
+        background: #f7f9fc;
+      }
+
+      .side-item b {
+        display: block;
+      }
+
+      .side-item span {
+        color: var(--muted);
+        font-size: 0.88rem;
+      }
+
+      .result-panel {
+        display: none;
+        border-color: rgba(33, 166, 122, 0.36);
+        background: linear-gradient(135deg, #ffffff, #f0fff8);
+      }
+
+      .result-panel.show {
+        display: block;
+      }
+
+      .result-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 10px;
+        margin: 14px 0;
+      }
+
+      .result-box {
+        padding: 12px;
+        border-radius: 8px;
+        background: #ffffff;
+        border: 1px solid var(--line);
+      }
+
+      .result-box strong {
+        display: block;
+        font-size: 1.5rem;
+        color: var(--blue);
+      }
+
+      .email-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+      }
+
+      .notice {
+        display: none;
+        margin: 0 0 18px;
+        padding: 13px 14px;
+        border: 1px solid #ffd1dc;
+        border-radius: 8px;
+        background: #fff0f4;
+        color: #9f1239;
+        font-weight: 850;
+      }
+
+      .notice.show {
+        display: block;
+      }
+
+      .toast {
+        position: fixed;
+        right: 18px;
+        bottom: 18px;
+        z-index: 40;
+        width: min(380px, calc(100% - 36px));
+        padding: 14px;
+        border: 1px solid #ffd1dc;
+        border-radius: 8px;
+        background: #ffffff;
+        color: #9f1239;
+        box-shadow: var(--shadow);
+        transform: translateY(120%);
+        transition: transform 0.22s ease;
+        font-weight: 850;
+      }
+
+      .toast.show {
+        transform: translateY(0);
+      }
+
+      footer {
+        width: min(1180px, calc(100% - 32px));
+        margin: 0 auto 34px;
+        color: var(--muted);
+        text-align: center;
+      }
+
+      @media (max-width: 980px) {
+        .hero-inner,
+        main {
+          grid-template-columns: 1fr;
+        }
+
+        .side-panel {
+          position: static;
+        }
+
+        .student-grid,
+        .result-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      @media (max-width: 700px) {
+        .hero {
+          padding-top: 22px;
+        }
+
+        .sticky-inner {
+          grid-template-columns: 1fr;
+          padding: 10px 0;
+        }
+
+        .sticky-inner .primary-action {
+          width: 100%;
+        }
+
+        .student-grid,
+        .options,
+        .result-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .exercise-header {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-inner">
+          <div>
+            <p class="eyebrow">Bài kiểm tra tương tác - Tiếng Anh 6 Global Success</p>
+            <h1>Unit 1 & Unit 2: My New School - My House</h1>
+            <p>
+              Học sinh làm trực tiếp trên web trong 45 phút. Khi nộp bài, hệ
+              thống tự tính điểm, số câu đúng, số câu sai và chuẩn bị email kết
+              quả gửi cho giáo viên.
+            </p>
+          </div>
+          <div class="hero-stats" aria-label="Thông tin bài kiểm tra">
+            <div class="stat-tile">
+              <div class="stat-icon" aria-hidden="true">⏱</div>
+              <div><strong>45 phút</strong><span>Đồng hồ tự đếm ngược</span></div>
+            </div>
+            <div class="stat-tile">
+              <div class="stat-icon" aria-hidden="true">✓</div>
+              <div><strong>52 câu</strong><span>Chấm tự động thang điểm 10</span></div>
+            </div>
+            <div class="stat-tile">
+              <div class="stat-icon" aria-hidden="true">✉</div>
+              <div><strong>Email cố định</strong><span>leminhhieu9899@gmail.com</span></div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="sticky-bar">
+        <div class="sticky-inner">
+          <div class="status-list">
+            <span class="pill" id="timerPill">⏳ 45:00</span>
+            <span class="pill warning" id="exitPill">⚠ Rời tab: 0 lần</span>
+            <span class="pill" id="progressPill">Đã trả lời: 0/52</span>
+          </div>
+          <button class="primary-action" id="submitTop" type="button">Nộp bài</button>
+        </div>
+      </div>
+
+      <main>
+        <section aria-label="Bài làm của học sinh">
+          <div class="notice" id="formNotice">
+            Vui lòng nhập họ tên và lớp trước khi nộp bài.
+          </div>
+
+          <section class="form-panel" aria-labelledby="studentInfoTitle">
+            <div class="section-title">
+              <span class="badge">1</span>
+              <div>
+                <h2 id="studentInfoTitle">Thông tin học sinh</h2>
+                <p style="margin: 4px 0 0; color: var(--muted)">
+                  Họ tên và lớp là bắt buộc để gửi kết quả cho giáo viên.
+                </p>
+              </div>
+            </div>
+            <div class="student-grid">
+              <label class="field-label">
+                Họ và tên
+                <input id="studentName" type="text" autocomplete="name" placeholder="Ví dụ: Nguyễn Minh Anh" />
+              </label>
+              <label class="field-label">
+                Lớp
+                <input id="studentClass" type="text" placeholder="Ví dụ: 6A1" />
+              </label>
+              <label class="field-label">
+                Email giáo viên
+                <input type="email" value="leminhhieu9899@gmail.com" readonly />
+              </label>
+            </div>
+          </section>
+
+          <section class="result-panel" id="resultPanel" aria-live="polite">
+            <div class="section-title">
+              <span class="badge" style="background: var(--soft-teal); color: var(--green)">✓</span>
+              <div>
+                <h2>Kết quả bài làm</h2>
+                <p id="resultSummary" style="margin: 4px 0 0; color: var(--muted)"></p>
+              </div>
+            </div>
+            <div class="result-grid">
+              <div class="result-box"><span>Điểm</span><strong id="scoreText">0</strong></div>
+              <div class="result-box"><span>Câu đúng</span><strong id="correctText">0</strong></div>
+              <div class="result-box"><span>Câu sai</span><strong id="wrongText">0</strong></div>
+              <div class="result-box"><span>Rời tab</span><strong id="exitText">0</strong></div>
+            </div>
+            <div class="email-actions">
+              <a class="primary-action" id="emailButton" href="#" role="button">Gửi kết quả cho giáo viên</a>
+              <button class="secondary-action" id="reviewButton" type="button">Xem lại câu sai</button>
+            </div>
+          </section>
+
+          <form id="quizForm">
+            <div id="quizMount"></div>
+            <button class="primary-action" id="submitBottom" type="button" style="width: 100%; min-height: 54px">
+              Nộp bài và xem điểm
+            </button>
+          </form>
+        </section>
+
+        <aside class="side-panel" aria-label="Quy định làm bài">
+          <div class="section-title">
+            <span class="badge" style="background: var(--soft-sun); color: #a15c00">!</span>
+            <div>
+              <h2>Quy định</h2>
+              <p style="margin: 4px 0 0; color: var(--muted)">Làm bài nghiêm túc trong tab này.</p>
+            </div>
+          </div>
+          <div class="side-list">
+            <div class="side-item">
+              <span class="badge">⏱</span>
+              <div><b>Giới hạn 45 phút</b><span>Hết giờ hệ thống tự nộp bài.</span></div>
+            </div>
+            <div class="side-item">
+              <span class="badge" style="background: var(--soft-rose); color: var(--rose)">⚠</span>
+              <div><b>Cảnh báo rời tab</b><span>Số lần rời tab được ghi vào kết quả email.</span></div>
+            </div>
+            <div class="side-item">
+              <span class="badge" style="background: var(--soft-teal); color: var(--teal)">✉</span>
+              <div><b>Gửi cho giáo viên</b><span>Email đã cố định theo yêu cầu.</span></div>
+            </div>
+          </div>
+        </aside>
+      </main>
+
+      <footer>
+        Bài kiểm tra Unit 1 & 2 - Tiếng Anh 6 Global Success. Trang hoạt động trực tiếp trên trình duyệt.
+      </footer>
+    </div>
+
+    <div class="toast" id="exitToast" role="alert">
+      Bạn vừa rời khỏi tab làm bài. Số lần rời tab đã được ghi nhận.
+    </div>
+
+    <script>
+      const TEACHER_EMAIL = "leminhhieu9899@gmail.com";
+      const TOTAL_SECONDS = 45 * 60;
+
+      const exercises = [
+        {
+          title: "Exercise 1. Choose the word whose underlined part is pronounced differently from the others.",
+          note: "Chọn A, B, C hoặc D.",
+          type: "choice",
+          points: 6,
+          questions: [
+            { id: "e1q1", prompt: "1.", options: ["A. book<u>s</u>", "B. lamp<u>s</u>", "C. kitchen<u>s</u>", "D. toilet<u>s</u>"], answer: "C" },
+            { id: "e1q2", prompt: "2.", options: ["A. clock<u>s</u>", "B. room<u>s</u>", "C. cupboard<u>s</u>", "D. bed<u>s</u>"], answer: "A" },
+            { id: "e1q3", prompt: "3.", options: ["A. m<u>a</u>ths", "B. cl<u>a</u>ss", "C. fl<u>a</u>t", "D. l<u>a</u>mp"], answer: "B" },
+            { id: "e1q4", prompt: "4.", options: ["A. l<u>u</u>nch", "B. s<u>u</u>bject", "C. c<u>u</u>pboard", "D. m<u>u</u>sic"], answer: "D" },
+            { id: "e1q5", prompt: "5.", options: ["A. <u>s</u>hower", "B. <u>s</u>chool", "C. <u>s</u>cience", "D. <u>s</u>ubject"], answer: "A" },
+            { id: "e1q6", prompt: "6.", options: ["A. <u>g</u>arden", "B. <u>g</u>ame", "C. lar<u>g</u>e", "D. <u>g</u>o"], answer: "C" }
+          ]
+        },
+        {
+          title: "Exercise 2. Give the correct form of the verbs in brackets.",
+          note: "Điền dạng đúng của động từ. Có thể dùng dạng viết tắt hoặc đầy đủ.",
+          type: "text",
+          points: 6,
+          questions: [
+            { id: "e2q1", prompt: "Lan (go) ______ to school by bus every day.", answer: ["goes"] },
+            { id: "e2q2", prompt: "They (not study) ______ music on Tuesday.", answer: ["do not study", "don't study", "dont study"] },
+            { id: "e2q3", prompt: "______ your brother (do) ______ his homework after dinner?", answer: ["does do", "does / do", "does, do"] },
+            { id: "e2q4", prompt: "My parents (have) ______ a small country house.", answer: ["have"] },
+            { id: "e2q5", prompt: "The school library (close) ______ at 5 p.m. every weekday.", answer: ["closes"] },
+            { id: "e2q6", prompt: "What time ______ Mai (get up) ______ every morning?", answer: ["does get up", "does / get up", "does, get up"] }
+          ]
+        },
+        {
+          title: "Exercise 3. Choose the best answer A, B, C, or D to complete each sentence.",
+          note: "Chọn đáp án đúng nhất.",
+          type: "choice",
+          points: 15,
+          questions: [
+            { id: "e3q1", prompt: "We ______ maths and English on Monday morning.", options: ["A. play", "B. do", "C. have", "D. study"], answer: "C" },
+            { id: "e3q2", prompt: "Students ______ morning exercise before their first lesson.", options: ["A. do", "B. play", "C. study", "D. have"], answer: "A" },
+            { id: "e3q3", prompt: "Phong often ______ chess with his classmates at break time.", options: ["A. does", "B. plays", "C. has", "D. studies"], answer: "B" },
+            { id: "e3q4", prompt: "Class 6A ______ a science lesson in the laboratory every Tuesday.", options: ["A. plays", "B. does", "C. has", "D. studies"], answer: "C" },
+            { id: "e3q5", prompt: "I use a ______ to make my pencils sharp.", options: ["A. rubber", "B. pencil sharpener", "C. compass", "D. calculator"], answer: "B" },
+            { id: "e3q6", prompt: "We keep our clothes in the ______.", options: ["A. wardrobe", "B. sink", "C. dishwasher", "D. bookcase"], answer: "A" },
+            { id: "e3q7", prompt: "We wash vegetables and dishes in the kitchen ______.", options: ["A. sofa", "B. sink", "C. shower", "D. wardrobe"], answer: "B" },
+            { id: "e3q8", prompt: "A ______ is a home on one floor of a large building.", options: ["A. country house", "B. town house", "C. flat", "D. boarding school"], answer: "C" },
+            { id: "e3q9", prompt: "Nick ______ near his new school.", options: ["A. live", "B. lives", "C. living", "D. to live"], answer: "B" },
+            { id: "e3q10", prompt: "______ your sister wear a uniform on Monday?", options: ["A. Do", "B. Does", "C. Is", "D. Are"], answer: "B" },
+            { id: "e3q11", prompt: "Duy ______ goes to school with Phong.", options: ["A. often", "B. is often", "C. often is", "D. does often"], answer: "A" },
+            { id: "e3q12", prompt: "Mai is ______ late for school because she always arrives before 7 a.m.", options: ["A. always", "B. usually", "C. never", "D. often"], answer: "C" },
+            { id: "e3q13", prompt: "This is ______ desk. She studies here every evening.", options: ["A. Elena", "B. Elenas", "C. Elena's", "D. Elena is"], answer: "C" },
+            { id: "e3q14", prompt: "The clock is ______ the picture and the window.", options: ["A. between", "B. under", "C. behind", "D. next"], answer: "A" },
+            { id: "e3q15", prompt: "The garden is ______ the house, so we walk through the house to reach it.", options: ["A. in front of", "B. behind", "C. on", "D. between"], answer: "B" }
+          ]
+        },
+        {
+          title: "Exercise 4. Read the passage and choose T or F.",
+          note: "Đọc đoạn văn và chọn True hoặc False.",
+          type: "choice",
+          points: 5,
+          passageTitle: "A FRIENDLY SCHOOL",
+          passage:
+            "Tom is a Grade 6 student at Sunshine Lower Secondary School. His school is in a small town and has twenty classrooms. There is also a library, a computer room, a music room, and a large playground. Tom goes to school by bicycle from Monday to Friday. His classes begin at 7:30. He usually studies maths, English, and science in the morning. His favourite subject is music because he enjoys singing. At break time, Tom often talks with his friends or plays chess. He never runs in the classroom. On Thursday afternoon, he joins the school football club. After school, he rides home and helps his mother. He does his homework at 7 p.m. Tom loves his school because his teachers are friendly and the lessons are interesting.",
+          questions: [
+            { id: "e4q1", prompt: "Tom's school is in a big city.", options: ["T", "F"], answer: "F" },
+            { id: "e4q2", prompt: "His school has twenty classrooms.", options: ["T", "F"], answer: "T" },
+            { id: "e4q3", prompt: "Music is Tom's favourite subject.", options: ["T", "F"], answer: "T" },
+            { id: "e4q4", prompt: "Tom joins the football club on Wednesday afternoon.", options: ["T", "F"], answer: "F" },
+            { id: "e4q5", prompt: "He does his homework at seven o'clock in the evening.", options: ["T", "F"], answer: "T" }
+          ]
+        },
+        {
+          title: "Exercise 5. Read the passage and choose the best answer.",
+          note: "Đọc đoạn văn và chọn đáp án đúng.",
+          type: "choice",
+          points: 5,
+          passage:
+            "My grandparents live in a country house near Ninh Binh. The house is not modern, but it is spacious and comfortable. It has a living room, three bedrooms, a kitchen, and two bathrooms. The living room is my favourite room. There is a large sofa opposite the television. A round table stands between two armchairs, and some family photos are on the wall. Behind the house is a beautiful garden with many flowers and fruit trees. My grandfather usually works there in the morning. My grandmother enjoys cooking in the kitchen. I visit them twice a month with my parents. We often have lunch together and walk around the garden. I like the house because it is quiet, and I always feel relaxed there.",
+          questions: [
+            { id: "e5q1", prompt: "Where do the writer's grandparents live?", options: ["A. In a city flat", "B. In a country house", "C. In a boarding school", "D. In a town house"], answer: "B" },
+            { id: "e5q2", prompt: "How many bedrooms are there?", options: ["A. Two", "B. Three", "C. Four", "D. Five"], answer: "B" },
+            { id: "e5q3", prompt: "What is opposite the television?", options: ["A. A round table", "B. An armchair", "C. A large sofa", "D. A family photo"], answer: "C" },
+            { id: "e5q4", prompt: "Where is the garden?", options: ["A. In front of the house", "B. Behind the house", "C. Next to the kitchen", "D. Between the bedrooms"], answer: "B" },
+            { id: "e5q5", prompt: "Why does the writer like the house?", options: ["A. It is modern and large.", "B. It is near the school.", "C. It is quiet and relaxing.", "D. It has a new television."], answer: "C" }
+          ]
+        },
+        {
+          title: "Exercise 6. Choose the underlined part A, B, C, or D that needs correction.",
+          note: "Chọn phần cần sửa lỗi.",
+          type: "choice",
+          points: 10,
+          questions: [
+            { id: "e6q1", prompt: "Our school (A) have a large (B) playground behind (C) the library (D) now.", options: ["A", "B", "C", "D"], answer: "A" },
+            { id: "e6q2", prompt: "(A) Do (B) your sister (C) walk to school (D) every day?", options: ["A", "B", "C", "D"], answer: "A" },
+            { id: "e6q3", prompt: "(A) They (B) doesn't study (C) music on (D) Friday.", options: ["A", "B", "C", "D"], answer: "B" },
+            { id: "e6q4", prompt: "(A) Mai (B) goes often to the library (C) after (D) school.", options: ["A", "B", "C", "D"], answer: "B" },
+            { id: "e6q5", prompt: "(A) This is (B) Nam new (C) school bag on the (D) chair.", options: ["A", "B", "C", "D"], answer: "B" },
+            { id: "e6q6", prompt: "(A) My mother (B) bedroom is (C) next to the (D) bathroom.", options: ["A", "B", "C", "D"], answer: "A" },
+            { id: "e6q7", prompt: "(A) The lamp is (B) between the bed (C) to the (D) desk.", options: ["A", "B", "C", "D"], answer: "C" },
+            { id: "e6q8", prompt: "(A) There (B) are a sofa (C) in the (D) living room.", options: ["A", "B", "C", "D"], answer: "B" },
+            { id: "e6q9", prompt: "(A) The clock is (B) in the wall (C) above the (D) television.", options: ["A", "B", "C", "D"], answer: "B" },
+            { id: "e6q10", prompt: "(A) How about (B) move the desk (C) next to the (D) window?", options: ["A", "B", "C", "D"], answer: "B" }
+          ]
+        },
+        {
+          title: "Exercise 7. Put the words in the correct order to make complete sentences.",
+          note: "Gõ câu hoàn chỉnh. Hệ thống bỏ qua chữ hoa/thường và dấu câu.",
+          type: "text",
+          points: 5,
+          questions: [
+            { id: "e7q1", prompt: "Hoa / her homework / does / What time / do / ?", answer: ["what time does hoa do her homework"] },
+            { id: "e7q2", prompt: "in a town house / your family / Does / live / ?", answer: ["does your family live in a town house"] },
+            { id: "e7q3", prompt: "next to / the window / is / My bed / .", answer: ["my bed is next to the window"] },
+            { id: "e7q4", prompt: "on the wall / two pictures / are / There / .", answer: ["there are two pictures on the wall"] },
+            { id: "e7q5", prompt: "my brother's / The desk / bedroom / is / in / .", answer: ["the desk is in my brother's bedroom", "the desk is in my brothers bedroom"] }
+          ]
+        }
+      ];
+
+      const state = {
+        exitCount: Number(sessionStorage.getItem("unit12ExitCount") || "0"),
+        submitted: false,
+        secondsLeft: TOTAL_SECONDS,
+        lastHiddenAt: 0,
+        result: null
+      };
+
+      const totalQuestions = exercises.reduce((sum, ex) => sum + ex.questions.length, 0);
+      const quizMount = document.getElementById("quizMount");
+      const timerPill = document.getElementById("timerPill");
+      const exitPill = document.getElementById("exitPill");
+      const progressPill = document.getElementById("progressPill");
+      const submitTop = document.getElementById("submitTop");
+      const submitBottom = document.getElementById("submitBottom");
+      const formNotice = document.getElementById("formNotice");
+      const resultPanel = document.getElementById("resultPanel");
+      const exitToast = document.getElementById("exitToast");
+
+      function optionLetter(optionText) {
+        const match = optionText.match(/^([ABCDTF])\./) || optionText.match(/^([TFABCD])$/);
+        return match ? match[1] : optionText.trim();
+      }
+
+      function normalizeText(value) {
+        return String(value || "")
+          .toLowerCase()
+          .replace(/[’']/g, "")
+          .replace(/[.,?!;:/\\-]/g, " ")
+          .replace(/\s+/g, " ")
+          .trim();
+      }
+
+      function normalizeAccepted(value) {
+        return normalizeText(value).replace(/\bdo not\b/g, "do not");
+      }
+
+      function renderQuiz() {
+        quizMount.innerHTML = exercises
+          .map((exercise, exerciseIndex) => {
+            const passage = exercise.passage
+              ? `<div class="passage">${exercise.passageTitle ? `<strong>${exercise.passageTitle}</strong><br />` : ""}${exercise.passage}</div>`
+              : "";
+
+            const questions = exercise.questions
+              .map((question, questionIndex) => {
+                const absoluteNumber =
+                  exercises.slice(0, exerciseIndex).reduce((sum, item) => sum + item.questions.length, 0) +
+                  questionIndex +
+                  1;
+                const controls =
+                  exercise.type === "choice"
+                    ? `<div class="options">${question.options
+                        .map((option) => {
+                          const value = optionLetter(option);
+                          return `<label class="option"><input type="radio" name="${question.id}" value="${value}" /><span>${option}</span></label>`;
+                        })
+                        .join("")}</div>`
+                    : `<input class="text-answer" type="text" name="${question.id}" placeholder="Nhập câu trả lời..." autocomplete="off" />`;
+
+                return `<article class="question" id="box-${question.id}" data-question-id="${question.id}">
+                  <div class="question-title"><span class="number">${absoluteNumber}</span><span>${question.prompt}</span></div>
+                  ${controls}
+                  <div class="feedback" id="feedback-${question.id}"></div>
+                </article>`;
+              })
+              .join("");
+
+            return `<section class="exercise" aria-labelledby="exercise-${exerciseIndex}">
+              <div class="exercise-header">
+                <div>
+                  <h2 id="exercise-${exerciseIndex}">${exercise.title}</h2>
+                  <p>${exercise.note}</p>
+                </div>
+                <span class="score-chip">${exercise.points} câu</span>
+              </div>
+              ${passage}
+              <div class="questions">${questions}</div>
+            </section>`;
+          })
+          .join("");
+      }
+
+      function getAnswer(question, type) {
+        const fields = document.querySelectorAll(`[name="${question.id}"]`);
+        if (type === "choice") {
+          const selected = Array.from(fields).find((field) => field.checked);
+          return selected ? selected.value : "";
+        }
+        return fields[0] ? fields[0].value : "";
+      }
+
+      function isCorrect(question, type, given) {
+        if (type === "choice") {
+          return given === question.answer;
+        }
+
+        const normalizedGiven = normalizeText(given);
+        return question.answer.some((answer) => normalizeAccepted(answer) === normalizedGiven);
+      }
+
+      function displayAnswer(question, type) {
+        if (type === "choice") {
+          return question.answer;
+        }
+        return question.answer[0];
+      }
+
+      function answeredCount() {
+        return exercises.reduce((count, exercise) => {
+          return (
+            count +
+            exercise.questions.filter((question) => {
+              const value = getAnswer(question, exercise.type);
+              return String(value).trim().length > 0;
+            }).length
+          );
+        }, 0);
+      }
+
+      function updateProgress() {
+        progressPill.textContent = `Đã trả lời: ${answeredCount()}/${totalQuestions}`;
+      }
+
+      function updateExitDisplay() {
+        exitPill.textContent = `⚠ Rời tab: ${state.exitCount} lần`;
+        document.getElementById("exitText").textContent = state.exitCount;
+        exitPill.classList.toggle("danger", state.exitCount > 0);
+      }
+
+      function formatTime(seconds) {
+        const minutes = Math.floor(seconds / 60)
+          .toString()
+          .padStart(2, "0");
+        const rest = Math.max(0, seconds % 60)
+          .toString()
+          .padStart(2, "0");
+        return `${minutes}:${rest}`;
+      }
+
+      function updateTimer() {
+        timerPill.textContent = `⏳ ${formatTime(state.secondsLeft)}`;
+        timerPill.classList.toggle("danger", state.secondsLeft <= 300);
+      }
+
+      function showExitToast() {
+        exitToast.classList.add("show");
+        window.setTimeout(() => exitToast.classList.remove("show"), 3600);
+      }
+
+      function recordExit() {
+        if (state.submitted) return;
+        const now = Date.now();
+        if (now - state.lastHiddenAt < 1200) return;
+        state.lastHiddenAt = now;
+        state.exitCount += 1;
+        sessionStorage.setItem("unit12ExitCount", String(state.exitCount));
+        updateExitDisplay();
+      }
+
+      function gradeQuiz(autoSubmitted = false) {
+        const studentName = document.getElementById("studentName").value.trim();
+        const studentClass = document.getElementById("studentClass").value.trim();
+
+        if (!studentName || !studentClass) {
+          formNotice.classList.add("show");
+          document.getElementById(!studentName ? "studentName" : "studentClass").focus();
+          return;
+        }
+
+        formNotice.classList.remove("show");
+        state.submitted = true;
+        submitTop.disabled = true;
+        submitBottom.disabled = true;
+
+        let correct = 0;
+        const wrongItems = [];
+
+        exercises.forEach((exercise) => {
+          exercise.questions.forEach((question) => {
+            const given = getAnswer(question, exercise.type);
+            const ok = isCorrect(question, exercise.type, given);
+            const box = document.getElementById(`box-${question.id}`);
+            const feedback = document.getElementById(`feedback-${question.id}`);
+
+            box.classList.remove("correct", "wrong");
+            box.classList.add(ok ? "correct" : "wrong");
+
+            if (ok) {
+              correct += 1;
+              feedback.textContent = "Đúng.";
+            } else {
+              const rightAnswer = displayAnswer(question, exercise.type);
+              feedback.textContent = `Chưa đúng. Đáp án đúng: ${rightAnswer}`;
+              wrongItems.push(`${question.id.toUpperCase()}: chọn/nhập "${given || "chưa trả lời"}", đáp án "${rightAnswer}"`);
+            }
+
+          });
+        });
+
+        const wrong = totalQuestions - correct;
+        const score = Math.round((correct / totalQuestions) * 1000) / 100;
+        state.result = { correct, wrong, score, studentName, studentClass, autoSubmitted, wrongItems };
+
+        document.getElementById("scoreText").textContent = score.toFixed(2);
+        document.getElementById("correctText").textContent = correct;
+        document.getElementById("wrongText").textContent = wrong;
+        document.getElementById("exitText").textContent = state.exitCount;
+        document.getElementById("resultSummary").textContent =
+          `${studentName} - Lớp ${studentClass}${autoSubmitted ? " | Bài đã được tự nộp vì hết giờ." : ""}`;
+
+        const subject = `Kết quả bài kiểm tra Unit 1 & 2 - ${studentName} - ${studentClass}`;
+        const body = [
+          "KẾT QUẢ BÀI KIỂM TRA UNIT 1 & UNIT 2 - TIẾNG ANH 6",
+          "",
+          `Họ tên học sinh: ${studentName}`,
+          `Lớp: ${studentClass}`,
+          `Điểm: ${score.toFixed(2)}/10`,
+          `Số câu đúng: ${correct}/${totalQuestions}`,
+          `Số câu sai: ${wrong}/${totalQuestions}`,
+          `Số lần học sinh rời tab: ${state.exitCount}`,
+          `Thời gian còn lại khi nộp: ${formatTime(state.secondsLeft)}`,
+          autoSubmitted ? "Trạng thái: Tự nộp vì hết giờ." : "Trạng thái: Học sinh tự bấm nộp.",
+          "",
+          "CÁC CÂU SAI:",
+          wrongItems.length ? wrongItems.join("\n") : "Không có."
+        ].join("\n");
+
+        document.getElementById("emailButton").href =
+          `mailto:${TEACHER_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+        resultPanel.classList.add("show");
+        resultPanel.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+
+      renderQuiz();
+      updateProgress();
+      updateExitDisplay();
+      updateTimer();
+
+      document.getElementById("quizForm").addEventListener("input", updateProgress);
+      document.getElementById("quizForm").addEventListener("change", updateProgress);
+      submitTop.addEventListener("click", () => gradeQuiz(false));
+      submitBottom.addEventListener("click", () => gradeQuiz(false));
+      document.getElementById("reviewButton").addEventListener("click", () => {
+        const firstWrong = document.querySelector(".question.wrong");
+        if (firstWrong) firstWrong.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+
+      const timer = window.setInterval(() => {
+        if (state.submitted) {
+          window.clearInterval(timer);
+          return;
+        }
+        state.secondsLeft -= 1;
+        updateTimer();
+        if (state.secondsLeft <= 0) {
+          window.clearInterval(timer);
+          state.secondsLeft = 0;
+          updateTimer();
+          gradeQuiz(true);
+        }
+      }, 1000);
+
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) {
+          recordExit();
+        } else if (!state.submitted && state.exitCount > 0) {
+          showExitToast();
+        }
+      });
+
+      window.addEventListener("beforeunload", (event) => {
+        if (!state.submitted) {
+          recordExit();
+          event.preventDefault();
+          event.returnValue = "";
+        }
+      });
+    </script>
+  </body>
+</html>
